@@ -1,0 +1,5 @@
+Setting,Variant,AUC,TPR@1%FPR,TPR@0.1%FPR,OOD FPR,n
+known,with cross-fitting,0.975 ± 0.001,0.771 ± 0.010,0.644 ± 0.019,0.0170 ± 0.0026,5
+known,without cross-fitting,0.948 ± 0.001,0.632 ± 0.007,0.594 ± 0.016,0.0174 ± 0.0006,5
+lofo,with cross-fitting,0.838 ± 0.105,0.650 ± 0.164,0.554 ± 0.189,0.0188 ± 0.0031,15
+lofo,without cross-fitting,0.893 ± 0.067,0.592 ± 0.166,0.329 ± 0.261,0.0176 ± 0.0033,15

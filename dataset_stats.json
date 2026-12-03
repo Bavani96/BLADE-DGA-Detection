@@ -1,0 +1,263 @@
+{
+ "banjori": {
+  "raw": 1000,
+  "unique_labels": 1000,
+  "kept": 1000
+ },
+ "bazarbackdoor": {
+  "raw": 110255,
+  "unique_labels": 108095,
+  "kept": 3000
+ },
+ "bumblebee": {
+  "raw": 100,
+  "unique_labels": 100,
+  "kept": 100
+ },
+ "charbot": {
+  "raw": 995,
+  "unique_labels": 995,
+  "kept": 995
+ },
+ "chinad": {
+  "raw": 256,
+  "unique_labels": 256,
+  "kept": 256
+ },
+ "corebot": {
+  "raw": 40,
+  "unique_labels": 1,
+  "kept": 0
+ },
+ "darkcracks": {
+  "raw": 31,
+  "unique_labels": 31,
+  "kept": 0
+ },
+ "dircrypt": {
+  "raw": 30,
+  "unique_labels": 30,
+  "kept": 0
+ },
+ "dmsniff": {
+  "raw": 70,
+  "unique_labels": 70,
+  "kept": 70
+ },
+ "dnschanger": {
+  "raw": 5,
+  "unique_labels": 5,
+  "kept": 0
+ },
+ "fobber": {
+  "raw": 600,
+  "unique_labels": 600,
+  "kept": 600
+ },
+ "fosniw": {
+  "raw": 202,
+  "unique_labels": 202,
+  "kept": 202
+ },
+ "gozi": {
+  "raw": 12,
+  "unique_labels": 12,
+  "kept": 0
+ },
+ "kraken": {
+  "raw": 3163,
+  "unique_labels": 744,
+  "kept": 744
+ },
+ "locky": {
+  "raw": 8,
+  "unique_labels": 8,
+  "kept": 0
+ },
+ "m0yv": {
+  "raw": 128,
+  "unique_labels": 128,
+  "kept": 128
+ },
+ "monerodownloader": {
+  "raw": 2500,
+  "unique_labels": 500,
+  "kept": 500
+ },
+ "murofet": {
+  "raw": 102020,
+  "unique_labels": 101510,
+  "kept": 3000
+ },
+ "mydoom": {
+  "raw": 99,
+  "unique_labels": 99,
+  "kept": 99
+ },
+ "necurs": {
+  "raw": 2048,
+  "unique_labels": 2048,
+  "kept": 2048
+ },
+ "neksminer": {
+  "raw": 81,
+  "unique_labels": 81,
+  "kept": 81
+ },
+ "newgoz": {
+  "raw": 1000,
+  "unique_labels": 1000,
+  "kept": 1000
+ },
+ "ngioweb": {
+  "raw": 1024,
+  "unique_labels": 1024,
+  "kept": 1024
+ },
+ "nymaim": {
+  "raw": 128,
+  "unique_labels": 128,
+  "kept": 128
+ },
+ "nymaim2": {
+  "raw": 704,
+  "unique_labels": 704,
+  "kept": 704
+ },
+ "orchard": {
+  "raw": 32,
+  "unique_labels": 9,
+  "kept": 0
+ },
+ "padcrypt": {
+  "raw": 24,
+  "unique_labels": 24,
+  "kept": 0
+ },
+ "pitou": {
+  "raw": 7,
+  "unique_labels": 7,
+  "kept": 0
+ },
+ "proslikefan": {
+  "raw": 100,
+  "unique_labels": 100,
+  "kept": 100
+ },
+ "pushdo": {
+  "raw": 1350,
+  "unique_labels": 1350,
+  "kept": 1350
+ },
+ "pykspa": {
+  "raw": 5010,
+  "unique_labels": 5010,
+  "kept": 3000
+ },
+ "qadars": {
+  "raw": 200,
+  "unique_labels": 200,
+  "kept": 200
+ },
+ "qakbot": {
+  "raw": 5000,
+  "unique_labels": 5000,
+  "kept": 3000
+ },
+ "qsnatch": {
+  "raw": 2757,
+  "unique_labels": 2659,
+  "kept": 2659
+ },
+ "ramnit": {
+  "raw": 100,
+  "unique_labels": 100,
+  "kept": 100
+ },
+ "ranbyus": {
+  "raw": 80,
+  "unique_labels": 80,
+  "kept": 80
+ },
+ "reconyc": {
+  "raw": 100,
+  "unique_labels": 100,
+  "kept": 100
+ },
+ "sharkbot": {
+  "raw": 28,
+  "unique_labels": 16,
+  "kept": 0
+ },
+ "shiotob": {
+  "raw": 2001,
+  "unique_labels": 2001,
+  "kept": 2001
+ },
+ "simda": {
+  "raw": 1000,
+  "unique_labels": 1000,
+  "kept": 1000
+ },
+ "sisron": {
+  "raw": 40,
+  "unique_labels": 10,
+  "kept": 0
+ },
+ "suppobox": {
+  "raw": 63231,
+  "unique_labels": 63231,
+  "kept": 3000
+ },
+ "symmi": {
+  "raw": 64,
+  "unique_labels": 1,
+  "kept": 0
+ },
+ "tempedreve": {
+  "raw": 1746,
+  "unique_labels": 1746,
+  "kept": 1746
+ },
+ "tinba": {
+  "raw": 401,
+  "unique_labels": 101,
+  "kept": 101
+ },
+ "tufik": {
+  "raw": 1020,
+  "unique_labels": 510,
+  "kept": 510
+ },
+ "unnamed_downloader": {
+  "raw": 60,
+  "unique_labels": 1,
+  "kept": 0
+ },
+ "unnamed_javascript_dga": {
+  "raw": 30,
+  "unique_labels": 30,
+  "kept": 0
+ },
+ "vawtrak": {
+  "raw": 100,
+  "unique_labels": 100,
+  "kept": 100
+ },
+ "verblecon": {
+  "raw": 1,
+  "unique_labels": 1,
+  "kept": 0
+ },
+ "zloader": {
+  "raw": 119236,
+  "unique_labels": 119236,
+  "kept": 3000
+ },
+ "_summary": {
+  "dga": 37726,
+  "benign": 37726,
+  "families_kept": 36,
+  "benign_ood": 7413
+ }
+}

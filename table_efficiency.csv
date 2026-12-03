@@ -1,0 +1,8 @@
+Model,Train time (s),Inference (µs/domain),Params
+LR-CharNgram,2.3,20.9,
+GBM-Lexical,1.4,11.0,
+BLM-OneClass,0.0,34.6,
+CharCNN,65.1,51.2,46657.0
+LSTM,44.8,39.7,26369.0
+BLADE (ours),2.6,16.4,
+BLADE + LR (ours),4.8,37.1,
